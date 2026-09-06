@@ -1,15 +1,12 @@
 ### Fiacre Bandaogo
 
-**Applied microeconometrics · Development economics**
+**Applied microeconometrics · Development economics [CV](https://fiacrebandaogo.github.io)**
 Research Assistant, CERDI — Université Clermont Auvergne · Clermont-Ferrand, France
 
 Development Economics Master's graduate (CERDI) and Research Assistant in applied
 microeconometrics, working on transport infrastructure, trade costs, and climate-related
 risk. I combine household-survey, satellite, and geospatial sources with gravity models
 and causal-inference methods in Stata, R, and Python.
-
-**[fiacrebandaogo.github.io](https://fiacrebandaogo.github.io)** — education, experience, and
-the [CV in PDF](https://fiacrebandaogo.github.io/CV_Fiacre_Bandaogo.pdf).
 
 ---
 
