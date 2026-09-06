@@ -20,4 +20,4 @@ and causal-inference methods in Stata, R, and Python.
   solution versions from a single script, and a one-click conda installer.
 
 **Contact** — [bandaogofiacre77@gmail.com](mailto:bandaogofiacre77@gmail.com) ·
-[LinkedIn](https://linkedin.com/in/fiacre-bandaogo)
+[LinkedIn](https://www.linkedin.com/in/fiacre-bandaogo-92a830255/)
