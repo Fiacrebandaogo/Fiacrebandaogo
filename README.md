@@ -8,75 +8,8 @@ microeconometrics, working on transport infrastructure, trade costs, and climate
 risk. I combine household-survey, satellite, and geospatial sources with gravity models
 and causal-inference methods in Stata, R, and Python.
 
----
-
-**[Download my CV (PDF)](https://fiacrebandaogo.github.io/CV_Fiacre_Bandaogo.pdf)** · [Full page](https://fiacrebandaogo.github.io)
-
-<details>
-<summary><b>Education</b> — degrees and coursework</summary>
-
-**Master's in Development Economics and Magistère in Economic Development** · 2022–2025
-Université Clermont Auvergne — CERDI
-Thesis: *Migration, Labor-Saving Technology Adoption, and Agricultural Transformation in Malawi.*
-Supervisors: Simone Bertoli and Vianney Dequiedt.
-
-**Bachelor's in Economics** · 2020–2023
-Université Clermont Auvergne — CERDI
-
-#### Relevant coursework
-
-- International Migration and Trade Policy — Ricardian, HOS and heterogeneous-firm models;
-  tariff structure and growth
-- Global Issues and International Institutions
-- Advanced Econometrics
-- Impact Evaluation
-- Survey Design and Survey-Data Processing
-
-</details>
-
-<details>
-<summary><b>Experience</b> — research positions, teaching, seminars</summary>
-
-#### Research positions
-
-**Research Assistant** · September 2025 — present
-CERDI, Université Clermont Auvergne — France · Supervisor: Florent Bresson
-*INEG-Risque — Inequality, Poverty, and Natural Disaster Mortality (212 countries, 2000–2025)*
-
-- Built the geocoding pipeline behind the EM-DAT data note.
-- Compiled the covariate set — GHSL and MODIS via Google Earth Engine, World Bank PIP/WDI,
-  Penn World Table, SWIID — and estimated PPML and negative-binomial models in Stata.
-
-**Research Intern** · April — June 2025
-CREM, Université de Rennes — France · Supervisors: Giuseppe Maggio and Stefanija Veljanoska
-*Impact evaluation of Malawi's Farm Input Subsidy Program (FISP) on household migration*
-
-- Harmonised a four-wave World Bank LSMS household panel — roughly 5,000 rural households,
-  2009–2016.
-- Estimated heterogeneity-robust staggered difference-in-differences, Mundlak correlated
-  random effects, and IV Probit in Stata.
-
-**Research Intern** · May — July 2024
-IRES, Université catholique de Louvain — Belgium · Supervisor: Fabio Mariani
-*Migration, cultural persistence, and far-right voting in Italy*
-
-- Estimated OLS and Poisson regressions with high-dimensional fixed effects on a
-  65-million-record Italian dataset.
-- Estimated difference-in-differences on electoral outcomes, 1948–2013; built interactive
-  maps in RShiny.
-
-#### Teaching
-
-**Python for Data Analysis** · 2026
-Designed and taught a twenty-session course of two and a half hours each, for complete
-beginners — from the first launch of the environment through to a full analysis project.
-
-#### Workshops and seminars
-
-- CERDI Development Economics Seminar — presenter and discussant, since 2025
-- Louvain Fresh Workshop, IRES, UCLouvain — June 2024
-
-</details>
+**[fiacrebandaogo.github.io](https://fiacrebandaogo.github.io)** — education, experience, and
+the [CV in PDF](https://fiacrebandaogo.github.io/CV_Fiacre_Bandaogo.pdf).
 
 ---
 
