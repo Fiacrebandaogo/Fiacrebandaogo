@@ -10,52 +10,7 @@ and causal-inference methods in Stata, R, and Python.
 
 ---
 
-<details>
-<summary><b>CV</b> — research, fields, skills</summary>
-
-#### Working paper and research in progress
-
-**A subnational geocoded dataset of global natural-hazard disasters in EM-DAT, 2000–2025**
-*Data note with Florent Bresson (CERDI), 2026 · manuscript available on request*
-
-- Geocoded 9,893 EM-DAT natural-hazard events into 49,922 sub-national administrative
-  polygons across 195 countries, resolving locations to the fourth administrative level.
-- Built a priority-ordered matching cascade (GAUL/GADM codes, harmonised gazetteer names,
-  then OpenStreetMap and Photon), flagging the provenance of every location; 86.4% resolved
-  from structured codes.
-
-**Road Infrastructure and Armed Conflict: Evidence from Ethiopia's Road Sector Development Program**
-*In progress*
-
-- Assembled a balanced 1997–2024 panel of 780 woredas and 15,714 kebeles from road-network,
-  ACLED, satellite and climate sources.
-- Computed market-access indices from gravity models with cost-distance travel-time matrices,
-  capturing trade costs and market integration.
-- Designed an identification strategy combining continuous-dose TWFE and a long-difference IV
-  from a minimum spanning tree.
-
-#### Fields and interests
-
-**Fields** — International trade and spatial integration; climate change and inequality;
-applied microeconometrics and statistics; development economics.
-
-**Interests** — Transport infrastructure and market integration; migration and labor
-reallocation; disaster exposure and vulnerability.
-
-#### Technical skills and languages
-
-`Python` · `Stata` · `R` · `QGIS` · `Google Earth Engine` · `LaTeX` · `Excel`
-
-French (native); English (fluent).
-
-#### References
-
-Florent Bresson, Associate Professor, CERDI, Université Clermont Auvergne
-Pierre Biscaye, Junior Professor, CERDI, Université Clermont Auvergne
-
-*Contact details available on request.*
-
-</details>
+**[Download my CV (PDF)](https://fiacrebandaogo.github.io/CV_Fiacre_Bandaogo.pdf)** · [Full page](https://fiacrebandaogo.github.io)
 
 <details>
 <summary><b>Education</b> — degrees and coursework</summary>
