@@ -1,6 +1,6 @@
-### Fiacre Bandaogo
+### Fiacre Bandaogo [CV](https://fiacrebandaogo.github.io)
 
-**Applied microeconometrics · Development economics [CV](https://fiacrebandaogo.github.io)**
+**Applied microeconometrics · Development economics**
 Research Assistant, CERDI — Université Clermont Auvergne · Clermont-Ferrand, France
 
 Development Economics Master's graduate (CERDI) and Research Assistant in applied
