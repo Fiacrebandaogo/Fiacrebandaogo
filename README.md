@@ -12,14 +12,5 @@ how poverty and inequality shape disaster mortality across 212 countries.
 
 ---
 
-**Repositories**
-
-- [ineg-risque-maps](https://github.com/Fiacrebandaogo/ineg-risque-maps) — Streamlit mapping
-  application accompanying the INEG-Risque project on inequality, poverty and natural-disaster
-  mortality.
-- [formation-python](https://github.com/Fiacrebandaogo/formation-python) — a twenty-session
-  Python course for complete beginners: syllabus, notebooks generated in participant and
-  solution versions from a single script, and a one-click conda installer.
-
 **Contact** — [bandaogofiacre77@gmail.com](mailto:bandaogofiacre77@gmail.com) ·
 [LinkedIn](https://www.linkedin.com/in/fiacre-bandaogo-92a830255/)
