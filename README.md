@@ -3,10 +3,12 @@
 **Applied microeconometrics · Development economics**
 Research Assistant, CERDI — Université Clermont Auvergne · Clermont-Ferrand, France
 
-Development Economics Master's graduate (CERDI) and Research Assistant in applied
-microeconometrics, working on transport infrastructure, trade costs, and climate-related
-risk. I combine household-survey, satellite, and geospatial sources with gravity models
-and causal-inference methods in Stata, R, and Python.
+Economics Master's graduate (CERDI) and Research Assistant in applied microeconometrics.
+I build analysis-ready household panels from raw survey microdata and estimate the causal
+effect of public transfers on household behaviour. My Master's thesis measures how migration
+and the transfer income it generates change agricultural input spending and family labour
+supply among Malawian households, using four waves of LSMS-ISA data. Current work estimates
+how poverty and inequality shape disaster mortality across 212 countries.
 
 ---
 
