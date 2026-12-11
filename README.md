@@ -1,7 +1,7 @@
 ### Fiacre Bandaogo [CV](https://fiacrebandaogo.github.io)
 
 **Applied microeconometrics · Development economics**
-Graduate Assistant, IDHEAP — University of Lausanne -- Lausanne, Suisse
+Graduate Assistant, IDHEAP — University of Lausanne - Lausanne, Suisse
 
 Economics Master's graduate (CERDI) and Research Assistant in applied microeconometrics.
 I build analysis-ready household panels from raw survey microdata and estimate the causal
