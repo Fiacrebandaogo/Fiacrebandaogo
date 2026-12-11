@@ -1,7 +1,7 @@
 ### Fiacre Bandaogo [CV](https://fiacrebandaogo.github.io)
 
 **Applied microeconometrics · Development economics**
-Research Assistant, CERDI — Université Clermont Auvergne · Clermont-Ferrand, France
+Graduate Assistant, IDHEAP — University of Lausanne -- Lausanne, Suisse
 
 Economics Master's graduate (CERDI) and Research Assistant in applied microeconometrics.
 I build analysis-ready household panels from raw survey microdata and estimate the causal
@@ -12,5 +12,5 @@ how poverty and inequality shape disaster mortality across 212 countries.
 
 ---
 
-**Contact** — [bandaogofiacre77@gmail.com](mailto:bandaogofiacre77@gmail.com) ·
+**Contact** — [bandaogofiacre77@gmail.com](mailto:Fiacre.Bandaogo@unil.ch)·
 [LinkedIn](https://www.linkedin.com/in/fiacre-bandaogo-92a830255/)
